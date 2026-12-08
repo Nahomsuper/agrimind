@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-labelledby="title" fill="none">
+  <title id="title">Agrimind</title>
+  <!-- Abstract terraced fields converging on an intelligence node + wordmark -->
+  <g color="#14331F" transform="translate(4 12)">
+    <path d="M4 36c9 0 9-5 18-5s9 5 18 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M4 28c9 0 9-5 18-5s9 5 18 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".72"/>
+    <path d="M4 20c9 0 9-5 18-5s9 5 18 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".48"/>
+    <path d="M30 13.5 33.5 10" stroke="#B07C3E" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="35" cy="8.5" r="3.2" fill="#B07C3E"/>
+  </g>
+  <text x="52" y="40" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="30" font-weight="600" letter-spacing="-.5" fill="#14331F">Agrimind</text>
+</svg>

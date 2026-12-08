@@ -1,0 +1,35 @@
+{
+  "name": "agrimind",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agrimind — Intelligent Agriculture for a Smarter Ethiopia. Premium Ethiopian agricultural intelligence platform.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "build": "vite build",
+    "start": "NODE_ENV=production tsx server/index.ts",
+    "preview": "NODE_ENV=production tsx server/index.ts",
+    "typecheck": "tsc --noEmit",
+    "seed:admin": "tsx server/seed-admin.ts"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

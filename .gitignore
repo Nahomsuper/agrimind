@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+.DS_Store
+coverage/
+.vite/
+
+# Nested standalone MasAI project (separate git repo)
+MasAI/
+# local session pointer
+session.txt
